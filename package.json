@@ -1,0 +1,38 @@
+{
+  "name": "@a2ui/markdown-it",
+  "version": "0.2.2+kaltura.1",
+  "description": "Kaltura patched copy of @a2ui/markdown-it 0.2.2: peers @a2ui/web_core ^0.15.0 and uses dompurify ^3.4.17.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaltura/a2ui-markdown-it.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kaltura/a2ui-markdown-it/issues"
+  },
+  "keywords": [
+    "a2ui",
+    "markdown",
+    "ai",
+    "agent",
+    "ui",
+    "renderer"
+  ],
+  "license": "Apache-2.0",
+  "author": "Google",
+  "type": "module",
+  "main": "./src/markdown.js",
+  "types": "./src/markdown.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/markdown.d.ts",
+      "default": "./src/markdown.js"
+    }
+  },
+  "dependencies": {
+    "dompurify": "^3.4.17",
+    "markdown-it": "^14.2.0"
+  },
+  "peerDependencies": {
+    "@a2ui/web_core": "^0.15.0"
+  }
+}

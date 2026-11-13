@@ -1,0 +1,10 @@
+This is a modified copy of @a2ui/markdown-it 0.2.2 (https://github.com/a2ui-project/a2ui,
+typescript/renderers/markdown-it), Copyright Google, licensed under Apache-2.0 (see LICENSE).
+
+Changes, all in package.json (Apache-2.0 section 4(b)):
+- version: 0.2.2+kaltura.1
+- peerDependencies: "@a2ui/web_core" is "^0.15.0" (was "^0.14.0")
+- dependencies: "dompurify" is "^3.4.17" (was "3.4.11"; 3.4.16 and older have a critical XSS advisory)
+- description, repository and bugs point to this repository
+
+No source file is changed. `node scripts/verify-upstream.mjs` checks this.
