@@ -13,7 +13,7 @@ permissions: {}
 jobs:
   upstream:
     name: matches upstream
-    runs-on: "codebuild-ovp-runner-${{ github.run_id }}-${{ github.run_attempt }}"
+    runs-on: "codebuild-ovp-runner-${{ github.run_id }}-${{ github.run_attempt }}-medium"
     timeout-minutes: 10
     permissions:
       contents: read
